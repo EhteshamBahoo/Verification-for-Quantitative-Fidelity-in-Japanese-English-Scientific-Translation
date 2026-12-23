@@ -40,9 +40,12 @@ Baselines: B0 unmodified; B1 normalised number matching; B2 direct LLM check and
 
 1. **The mediator is weakly novel.** TRIVE already gates correction on rule checks plus an LLM score, for at most two rounds (`yang2026trive`, section 3). M-MAD already combines consensus checking with a final judge (`feng2025mmad`).
 2. **RQ3 is probably underpowered.** B3 and B4 differ only on mediated cases. If 2% of 400 sentences contain a relevant error **[A]**, that is about 8 errors per model, too few to separate two correction methods.
-3. **Extraction may be the bottleneck.** On MeasEval, human agreement (Krippendorff's alpha) was 0.943 for quantities but 0.546 for measured entities and 0.334 for qualifiers (`harper2021measeval`, Table 1). Entity links are exactly what the verifier depends on.
+3. **Extraction may be the bottleneck.** On MeasEval, human agreement (Krippendorff's alpha) was 0.943 for quantities but 0.546 for measured entities and 0.334 for qualifiers (`harper2021measeval`, Table 1). Entity links are exactly what the verifier depends on. Newer extractors may do better: Quinex reports 82% F1 for entities in English (`gopfert2026quinex`, abstract). Japanese performance is unknown.
 4. **Language pair alone is not novelty.** Japanese-English supports an empirical or dataset contribution, not a methodological one.
 5. **ASPEC-JE references are not a gold standard.** The corpus was aligned automatically from comparable abstracts. The authors' own low-similarity example renders "about the 22nd day" as "in 3 weeks" (`nakazawa2016aspec`, p. 2205 and Figure 1).
+
+6. **Errors may be rare.** SALTED flagged only 11-96 numerical-value errors per 100,000 news sentences per system (`raunak2022salted`, Table 5). The pilot must therefore select quantity-dense sentences.
+7. **A close system exists.** SIF 2.0 already inspects numbers and units in technical translation, with bounded repair and escalation (`kuzmenko2026sif`).
 
 ## 6. Possible contributions
 

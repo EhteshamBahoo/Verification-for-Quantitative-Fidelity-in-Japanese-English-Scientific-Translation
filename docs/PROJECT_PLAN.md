@@ -22,8 +22,9 @@ Hours are planning assumptions, not measurements. They exclude annotator time. E
 - [ ] Obtain AMART and the financial-document paper through the university library
 
 **Phase 1**
-- [ ] Complete paper records; backward and forward citation search; CiNii and J-STAGE search
-- [ ] `NOVELTY_DECISION.md`
+- [ ] Complete paper records and searches (forward citations done; gaps listed in `LITERATURE_REVIEW.md`)
+- [x] `NOVELTY_DECISION.md`, draft
+- [ ] Read AMART in full and finalise the decision
 - [ ] `DATA_MANAGEMENT.md`: ASPEC answers from JST, and an openly licensed alternative
 - [ ] `PILOT_PROTOCOL.md` with acceptance criteria fixed in advance
 - [ ] Pilot, only if approved

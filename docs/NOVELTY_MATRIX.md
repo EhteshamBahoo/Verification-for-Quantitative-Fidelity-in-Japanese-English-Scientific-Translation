@@ -1,6 +1,6 @@
 # Novelty comparison matrix
 
-Status: **preliminary**, 2026-12-24. Classifications may change after AMART and the remaining papers are read in full.
+Status: **preliminary**, 2026-12-24. Classifications may change after AMART is read in full. The current decision is in `NOVELTY_DECISION.md`.
 
 ## 1. Coverage by paper
 
@@ -20,6 +20,9 @@ Y = covered, P = partly, N = not found in what we read, ? = not checked or not a
 | M-MAD 2025 | ? | ? | ? | ? | Y | N | Y | ? | N |
 | MAATS 2025 | P | ? | ? | ? | Y | ? | P | ? | P |
 | AIDA 2026 | ? | ? | ? | ? | Y | N | Y | ? | N (EN-JA) |
+| SIF 2.0 2026 | Y | Y | N | N | Y | Y | N | Y (technical) | N |
+| SALTED 2022 | Y | Y | N | N | Y | N | N | N | N |
+| Quinex 2026 | Y | Y | ? | Y | N | N | N | Y | N |
 | Beesetty 2026 | Y | N | N | P (observed, no method) | Y | N | N | N | N |
 
 ## 2. Classification of proposed contributions
@@ -31,8 +34,8 @@ Y = covered, P = partly, N = not found in what we read, ? = not checked or not a
 | 3 | Quantitative semantic verification across languages | **Potentially distinct** | ACES 5.4 has swapped-assignment items but no quantity-specific analysis that we found. CEF and AskQE are generic competitors. Beesetty reports no automated method |
 | 4 | Multi-agent translation verification | **Already established** | MAATS, TRIVE, AIDA, Briva-Iglesias |
 | 5 | Conditional mediator for conflicts | **Substantially overlapping** | TRIVE (gated correction); M-MAD (consensus, then judge); AIDA (arbiter). The trigger on verifier-reviewer disagreement was not found elsewhere, but it is a small difference |
-| 6 | Evidence-grounded quantitative correction | **Substantially overlapping** | Tang's extract-and-convert post-editing. Correcting relations rather than values was not found |
-| 7 | The combination, in scientific translation | **Insufficient evidence** | Not found, but a combination of known parts is a weak claim, and AMART is unread |
+| 6 | Evidence-grounded quantitative correction | **Substantially overlapping** | SIF 2.0 (bounded repair with evidence); Tang's extract-and-convert post-editing. Correcting relations rather than values was not found |
+| 7 | The combination, in scientific translation | **Substantially overlapping** | SIF 2.0 already joins inspection, repair and escalation for technical text. It has no entity-quantity check that we found |
 
 ## 3. Novelty by type
 
@@ -49,7 +52,7 @@ The pilot must be able to confirm this argument, not only refute it.
 
 ## 5. Preliminary recommendation
 
-**CONDITIONAL GO, for a narrower paper.** This is not the formal Phase 1 decision. Conditions:
+**CONDITIONAL GO, for a narrower paper.** See `NOVELTY_DECISION.md`. Conditions:
 
 1. AMART is read in full and does not already cover quantity relations.
 2. The pilot finds value-preserving errors in natural LLM output at a rate that supports analysis.

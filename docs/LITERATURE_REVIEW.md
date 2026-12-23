@@ -1,6 +1,6 @@
 # Literature review
 
-Status: initial search, 2026-12-24. **This is not the full Phase 1 review.**
+Status: Task 01 search, 2026-12-24. **Incomplete:** AMART is unread and some databases are unsearched (section 3).
 
 Access levels: **Full** = whole text read. **Passages** = full text obtained, but only the relevant sections read. **Abstract** = abstract only. **Secondary** = known only through search summaries or metadata.
 
@@ -38,11 +38,25 @@ Access levels: **Full** = whole text read. **Passages** = full text obtained, bu
 | DEMETR 2022, `karpinska2022demetr` | Passages | Includes an incorrect-number perturbation; Japanese is among its ten source languages |
 | 岩國 et al. 2025, `iwakuni2025word` (romanisation of the name unconfirmed) | Abstract | EN-JA financial text with altered numbers and names; xCOMET tends to over-flag correct tokens. Non-reviewed technical report |
 
+### Added in Task 01
+
+| Paper | Access | Why it matters |
+|---|---|---|
+| SIF 2.0 2026, `kuzmenko2026sif` | Passages | **Closest system.** Inspects technical translations for terms, numbers, units and formulas; bounded repair, escalation and rejection with evidence. EN-UK. Reports 73/73 protected elements kept with source-side protection against 48/73 without. Non-reviewed preprint |
+| SALTED 2022, `raunak2022salted` | Passages | Detectors for numbers, units and currencies. **Base-rate evidence:** 11-96 numerical and 6-46 unit errors per 100,000 EN-DE news sentences (Table 5) |
+| Quinex 2026, `gopfert2026quinex` | Abstract | Reports F1 above 98% for quantities, 82% for entities and 87% for properties. Much better than 2021 MeasEval systems, though the evaluation may not be comparable |
+| Diagnose, Then Repair 2026, `wang2026diagnose` | Passages | Evaluator lists errors, then a separate LLM makes minimal edits limited to them. Includes Japanese as a target |
+| Predict and Fix 2026, `modrzejewski2026predict` | Abstract | One small model predicts quality and decides whether to edit; targets over-editing |
+| Kurniawan et al. 2026, `kurniawan2026emergency` | Passages | Human error annotation of recent LLM output: 40 messages, 5 languages, 3 systems. A useful template for a small study. Japanese not included |
+| WikiHow-MY 2026, `sone2026wikihow` | Abstract | Score covering step, action, entity and quantity preservation. Surface version did not track human judgement (r about 0), while a learned judge did (r = 0.53). A warning for deterministic matching |
+| 小谷野 et al. 2023, `koyano2023quantity` | Passages | Japanese corpus of numeral expressions, classifying counters, forms and usage. Useful for our error taxonomy |
+
 ## 3. Search log
 
 - English and Japanese web searches on number translation, quantity-entity errors, QA-based MT evaluation, debate and adjudication, ASPEC with LLMs, and Japanese quantity expressions.
-- Semantic Scholar citations: Wang et al. 2021 (13 found) and AMART (3 found). The query for Tang et al. was rate-limited and must be repeated.
-- **Not done:** CiNii, J-STAGE, IEEE and ACM database searches; systematic backward citation search.
+- Semantic Scholar citations: Wang et al. 2021 (13 found) and AMART (3 found). OpenAlex citations: Tang et al. (9), Wang et al. (12 listed), AskQE (11 listed), MeasEval (45 cited, most listed).
+- CiNii: eight queries. Six returned few or no relevant items; two failed. J-STAGE: through web search only.
+- **Not done:** direct IEEE and ACM searches; systematic backward citation search; full reading of AMART, Pielka et al. and Quinex.
 
 No paper measuring value-preserving quantitative errors in Japanese-English scientific translation was found. **This is absence of evidence from a limited search, not proof of a gap.**
 
