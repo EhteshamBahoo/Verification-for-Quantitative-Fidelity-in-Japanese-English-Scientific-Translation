@@ -1,0 +1,29 @@
+# Restricted corpora, annotations and anything derived from them. Never commit.
+data/raw/
+data/processed/
+data/annotations/
+results/raw/
+*.aspec
+literature/pdfs/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Models
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# Python and OS
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.DS_Store
